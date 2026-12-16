@@ -1,4 +1,4 @@
-# QueryGenius AI – Intelligent Data Analytics Platform
+﻿# QueryGenius AI – Intelligent Data Analytics Platform
 
 An AI-powered data analytics platform that transforms business sales data into meaningful insights using natural language queries, SQL, and interactive visualizations.
 
@@ -7,6 +7,17 @@ An AI-powered data analytics platform that transforms business sales data into m
 **QueryGenius AI** is an intelligent business analytics application built with Python and Streamlit. It enables users to explore sales data, monitor business performance, analyze trends, and generate insights through an interactive dashboard and an AI-powered assistant.
 
 The platform integrates Google's Gemini AI with an SQLite database to help users ask business-related questions in natural language and obtain data-driven answers.
+
+## Project Screenshots
+
+### 1. Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### 2. Data Analytics
+![Analytics](screenshots/analytics.png)
+
+### 3. AI Data Assistant
+![AI Assistant](screenshots/ai-assistant.png)
 
 ## Key Features
 
